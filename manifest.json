@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-wiki-agent-production",
+  "generated": "2026-04-23",
+  "skills": [
+    "obsidian-wiki-steward",
+    "obsidian-wiki-tools"
+  ],
+  "templates": [
+    "concept-note.md",
+    "source-note.md",
+    "project-note.md",
+    "synthesis-note.md",
+    "maintenance-note.md",
+    "meta-index.md",
+    "meta-log.md",
+    "meta-schema.md"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "action": "build_note",
+  "payload": {
+    "title": "Local-First Knowledge Bases",
+    "type": "concept",
+    "status": "draft",
+    "tags": [
+      "knowledge-base",
+      "local-first"
+    ],
+    "aliases": [],
+    "related": [
+      "[[Obsidian]]",
+      "[[Local-first software]]"
+    ],
+    "body": "## One-line definition\n\nA knowledge base where primary data ownership starts on the client.\n\n## Why it matters\n\nImproves control, offline resilience, and durability."
+  }
+}

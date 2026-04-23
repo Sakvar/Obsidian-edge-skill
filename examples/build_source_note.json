@@ -1,0 +1,27 @@
+{
+  "action": "build_source_note",
+  "payload": {
+    "title": "Obsidian as IDE for thinking",
+    "sourceType": "article",
+    "url": "https://example.com/article",
+    "author": "Example Author",
+    "published": "2026-04-22",
+    "summary": "Short summary of the article.",
+    "keyClaims": [
+      "Claim 1",
+      "Claim 2"
+    ],
+    "evidence": [
+      "Example 1",
+      "Example 2"
+    ],
+    "openQuestions": [
+      "What are the limits on mobile?"
+    ],
+    "related": [
+      "[[Obsidian]]",
+      "[[Knowledge Base]]"
+    ],
+    "excerpt": "Original excerpt goes here."
+  }
+}

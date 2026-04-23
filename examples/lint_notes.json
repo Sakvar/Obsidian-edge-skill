@@ -1,0 +1,19 @@
+{
+  "action": "lint_notes",
+  "payload": {
+    "notes": [
+      {
+        "title": "RAG",
+        "content": "# RAG\n\nSee [[Vector Databases]]"
+      },
+      {
+        "title": "Retrieval Augmented Generation",
+        "content": "# Retrieval Augmented Generation\n\nDefinition only."
+      },
+      {
+        "title": "Local-First Software",
+        "content": "# Local-First Software"
+      }
+    ]
+  }
+}
