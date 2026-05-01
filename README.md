@@ -67,9 +67,18 @@ obsidian-wiki-agent-production/
     project-note.md
     synthesis-note.md
     maintenance-note.md
+    fleeting-note.md
+    entity-note.md
+    person-note.md
+    place-note.md
+    comparison-note.md
+    journal-note.md
     meta-index.md
     meta-log.md
     meta-schema.md
+    meta-inbox-status.md
+    meta-aliases.md
+    meta-maintenance.md
 ```
 
 ## Suggested vault layout
