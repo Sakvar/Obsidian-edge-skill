@@ -1,0 +1,19 @@
+{
+  "action": "build_dashboard",
+  "payload": {
+    "stats": {
+      "inbox": 12,
+      "sources": 20,
+      "concepts": 48,
+      "syntheses": 9,
+      "orphans": 7,
+      "stale": 5
+    },
+    "topTags": [
+      { "tag": "ai", "count": 14 },
+      { "tag": "obsidian", "count": 9 },
+      { "tag": "local-first", "count": 6 },
+      { "tag": "knowledge-base", "count": 5 }
+    ]
+  }
+}

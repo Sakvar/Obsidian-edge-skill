@@ -1,0 +1,20 @@
+{
+  "action": "build_synthesis_note",
+  "payload": {
+    "title": "Why local-first matters",
+    "shortAnswer": "It improves ownership, offline resilience, and long-term durability of personal data.",
+    "supportingNotes": [
+      "[[Obsidian]]",
+      "[[Local-First Software]]",
+      "[[Local-First Knowledge Bases]]"
+    ],
+    "contradictions": [
+      "Offline sync introduces conflict-resolution costs.",
+      "Local-first is harder to operate at team scale."
+    ],
+    "missing": [
+      "Need empirical adoption examples.",
+      "Need a comparison with cloud-first knowledge tools."
+    ]
+  }
+}

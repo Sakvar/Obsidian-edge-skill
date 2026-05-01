@@ -1,0 +1,17 @@
+{
+  "action": "build_maintenance_note",
+  "payload": {
+    "title": "Vault maintenance 2026-04-22",
+    "issues": [
+      "3 orphan pages",
+      "2 duplicate concept candidates",
+      "1 stale source note"
+    ],
+    "actions": [
+      "Merge [[RAG]] and [[Retrieval Augmented Generation]]",
+      "Link [[Vector database benchmarking]] to [[RAG]]",
+      "Promote [[Inbox: local-first article]] to [[Local-First Knowledge Bases]]"
+    ],
+    "logEntry": "2026-04-22 | lint | duplicates=2 | orphans=3 | stale=1"
+  }
+}
